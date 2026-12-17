@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖沁vlog_糖沁vlog日常生活_糖沁vlog成长记录</title>
+<meta name="description" content="糖沁vlog是一个记录真实生活与成长的中文视频品牌，用日常镜头讲述糖沁vlog的烟火气、城市漫步与自我提升故事。">
+<meta name="keywords" content="糖沁vlog,糖沁vlog日常生活,糖沁vlog成长记录,生活记录,城市漫步">
+<meta name="theme-color" content="#2f5d62">
+<link rel="canonical" href="https://www.tangqinvlog.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "糖沁vlog",
+  "url": "https://www.tangqinvlog.cn/",
+  "inLanguage": "zh-CN",
+  "description": "糖沁vlog是一个记录真实生活与成长的中文视频品牌",
+  "publisher": {
+    "@type": "Organization",
+    "name": "糖沁vlog",
+    "logo": "https://picsum.photos/seed/tqvlogo/200/200"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#2f5d62;
+  --primary-2:#3f8a87;
+  --accent:#e0a45c;
+  --ink:#1f2b2c;
+  --ink-2:#44585a;
+  --line:#dde6e5;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,43,44,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.7;font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw + .6rem,2.2rem)}
+h3{font-size:clamp(1.05rem,1.2vw + .7rem,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;color:var(--primary);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{
+  display:flex;gap:1.25rem;align-items:center;margin-left:auto;list-style:none;padding:0;margin:0 0 0 auto;
+}
+.nav-links a{
+  padding:.35rem .2rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;
+  transition:color .2s,background .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary);background:#e8f1f0;outline:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;
+  padding:.45rem .8rem;border-radius:10px;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;background:#fff;
+  font-size:.9rem;width:11rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--primary-2);outline-offset:1px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%,rgba(63,138,135,.35),transparent 60%),
+    linear-gradient(155deg,#22494d 0%,#2f5d62 45%,#3d7f7c 100%);
+  color:#f2fbfa;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw + .5rem,3rem);color:#fff;letter-spacing:.5px}
+.hero .kicker{
+  display:inline-block;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;
+  padding:.3rem .8rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#d8ecea;max-width:44rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;
+  background:#fff;color:var(--primary);font-weight:700;border:1px solid #fff;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;
+  padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#cfe6e4;padding-top:.6rem}
+
+/* section */
+section.block{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .tag{
+  color:var(--primary-2);font-weight:700;font-size:.85rem;letter-spacing:.15em;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.4rem,2vw,1.9rem);color:var(--primary)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d4}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.card .meta{display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--ink-2);margin-bottom:.5rem;flex-wrap:wrap}
+.badge{background:#e8f1f0;color:var(--primary);border-radius:999px;padding:.1rem .6rem;font-size:.75rem;font-weight:600}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .75rem;font-size:.8rem;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip.liked{background:#fde9e4;border-color:#f2b7ab;color:#b7442c}
+.chip.saved{background:#fdf3e0;border-color:#e8c88c;color:#8a5c12}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .label{font-size:.85rem;color:var(--ink-2);margin-right:.3rem}
+.empty{
+  text-align:center;color:var(--ink-2);padding:2.5rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.5rem;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline h3{margin-bottom:.25rem}
+.timeline time{font-size:.8rem;color:var(--primary-2);font-weight:700}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* 人物/理念 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 0 .6rem 1rem;color:var(--ink-2);
+  font-style:italic;background:#fff;border-radius:0 10px 10px 0;
+}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover,.faq-q:focus-visible{background:#f2f8f7;outline:none}
+.faq-q .ic{color:var(--primary-2);transition:transform .25s;font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(140deg,#2f5d62,#3f8a87);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d9ecea;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:#cfe6e4}
+.sub-form input:focus{outline:2px solid #fff;outline-offset:2px}
+.sub-note{font-size:.82rem;color:#cfe6e4;margin-top:.6rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:#1f2b2c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#1f2b2c;color:#c8d6d5;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.4rem}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid #35494b;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--primary-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;flex-direction:column;align-items:flex-start;gap:.2rem;width:100%;
+    padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;padding:.55rem .4rem}
+  .search-box{width:100%;order:3;margin-top:.5rem}
+  .search-box input{width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="糖沁vlog 首页"><span class="dot"></span>糖沁vlog</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">关于糖沁</a></li>
+      <li><a href="#series">糖沁vlog</a></li>
+      <li><a href="#timeline">成长记录</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#subscribe">订阅</a></li>
+    </ul>
+    <div class="search-box">
+      <label for="siteSearch" class="sr" style="position:absolute;left:-9999px">搜索内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索糖沁vlog内容…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Living Journal · 城市日常</span>
+        <h1>糖沁vlog：把平凡日子拍成有温度的生活记录</h1>
+        <p>糖沁vlog 是一档以真实生活为底色的中文影像栏目。镜头跟着糖沁走过清晨的菜市场、午后的旧书店、加班后的夜宵摊，也记录她整理房间、学新菜、练习表达与坚持记账的那些细小瞬间。这里没有精修过的样板人生，只有一段段可以被反复观看的日常切片。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#series">查看糖沁vlog系列</a>
+          <a class="btn ghost" href="#subscribe">订阅更新提醒</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/tangqin-hero/900/675" alt="糖沁vlog镜头下的清晨街市与一杯冒热气的豆浆">
+        <figcaption>糖沁vlog · 第六季开场：一个普通工作日的清晨七点</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">关于这个栏目</div>
+        <h2>糖沁vlog 想记录什么</h2>
+        <p>很多人喜欢把生活过成结论，糖沁vlog 更愿意记录过程。从买菜到收摊，从煮一碗面到写完一篇日记，糖沁vlog 相信真正支撑一个人的，是那些看起来没什么可说的时刻。栏目每周更新两期，一期长片讲一段完整的经历，一期短片留给当天的情绪和天气。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>糖沁vlog 的拍摄方式很朴素：一台相机、一支领夹麦，偶尔加上朋友的手持补拍。糖沁坚持边走边讲，把当时想到的、忘记的、后来才明白的都说出来，让观众看到的不是一个被剪得很干净的成品，而是一个正在发生的真实过程。也正因为这样，糖沁vlog 的评论区常常变成陌生人互相打气的地方。</p>
+          <p>在选题上，糖沁vlog 会提前列出当月想做的事：读两本书、去看一次展、给阳台添一盆绿植、把衣柜重新整理一遍。这些计划并不宏大，但它们让每一期视频都有明确的动作和去处，而不是漫无目的地闲聊。糖沁vlog 的观众说，看完以后总会想立刻起身做一件小事。</p>
+          <blockquote class="quote">“生活不会因为你按下录制键就变得特别，但糖沁vlog 希望你在看的时候，愿意对自己的一天多一点耐心。”</blockquote>
+        </div>
+        <img src="https://picsum.photos/seed/tangqin-about/800/600" alt="糖沁vlog拍摄现场：桌面上摊开的笔记本、相机与一杯茶">
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>6</strong><span>季生活影像</span></div>
+        <div class="stat"><strong>180+</strong><span>已发布糖沁vlog</span></div>
+        <div class="stat"><strong>420</strong><span>天连续记录</span></div>
+        <div class="stat"><strong>3</strong><span>常驻拍摄城市</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">栏目与内容</div>
+        <h2>糖沁vlog 内容系列一览</h2>
+        <p>糖沁vlog 把内容分成几个固定系列，方便你按心情选择。点击标签可以筛选，每一期都附有点赞与收藏，方便把想看的先存起来。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <span class="label">筛选：</span>
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="food">一餐一事</button>
+        <button class="chip" data-filter="city">城市漫步</button>
+        <button class="chip" data-filter="growth">自我提升</button>
+        <button class="chip" data-filter="talk">夜谈</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-cat="food">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-food1/600/380" alt="糖沁vlog一餐一事：厨房里正在煮的番茄鸡蛋面">
+          <div class="body">
+            <div class="meta"><span class="badge">一餐一事</span><span>糖沁vlog · 第6季</span></div>
+            <h3>番茄鸡蛋面的第十五种做法</h3>
+            <p>糖沁vlog 花了整个夏天试番茄鸡蛋面的不同火候，从先炒蛋到先熬汤，最后留下三种能稳定复制的方法。这期还聊了为什么简单的饭最能安定情绪。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="128">👍 点赞 128</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-city1/600/380" alt="糖沁vlog城市漫步：老街转角处亮着灯的旧书店">
+          <div class="body">
+            <div class="meta"><span class="badge">城市漫步</span><span>糖沁vlog · 第6季</span></div>
+            <h3>沿着旧书店走完的一条街</h3>
+            <p>糖沁vlog 用两个下午走完了一条不到八百米的街，遇到三家快要关门的旧书店，也遇到一位把读书当成日常的店主。视频保留了大部分现场声音。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="96">👍 点赞 96</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="growth">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-growth1/600/380" alt="糖沁vlog自我提升：书桌上摊开的手账和彩笔">
+          <div class="body">
+            <div class="meta"><span class="badge">自我提升</span><span>糖沁vlog · 第5季</span></div>
+            <h3>我用一本手账把焦虑拆开了</h3>
+            <p>这期糖沁vlog 展示了她连续三十天的手账页面，包括每天的待办、情绪记号与小总结。她说记录的意义不是完成，而是看清自己卡在哪里。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="210">👍 点赞 210</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-talk1/600/380" alt="糖沁vlog夜谈：夜晚阳台上的椅子和暖色台灯">
+          <div class="body">
+            <div class="meta"><span class="badge">夜谈</span><span>糖沁vlog · 第5季</span></div>
+            <h3>关于二十几岁要不要换城市</h3>
+            <p>糖沁vlog 邀请两位在不同城市生活的朋友一起聊搬迁、工作和关系。没有标准答案，只把各自的犹豫和决定摊在台面上，供你参考。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="174">👍 点赞 174</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-food2/600/380" alt="糖沁vlog一餐一事：菜市场摊位上的新鲜蔬菜">
+          <div class="body">
+            <div class="meta"><span class="badge">一餐一事</span><span>糖沁vlog · 第6季</span></div>
+            <h3>五十块预算的菜市场晚餐</h3>
+            <p>从早市挑菜、跟摊主还价到回家做三道菜，糖沁vlog 完整记录了这顿晚餐的成本和时间。她说做菜这件事，越会算账反而越轻松。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="143">👍 点赞 143</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img class="thumb" src="https://picsum.photos/seed/tangqin-city2/600/380" alt="糖沁vlog城市漫步：傍晚天桥上的行人剪影">
+          <div class="body">
+            <div class="meta"><span class="badge">城市漫步</span><span>糖沁vlog · 第5季</span></div>
+            <h3>下班后的一小时散步路线</h3>
+            <p>糖沁vlog 设计了一条适合下班后放空的散步路线：天桥、河边小路、便利店，最后回到小区门口。全程不赶时间，只把呼吸放慢。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="88">👍 点赞 88</button>
+              <button class="chip save">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyTip">没有找到匹配的糖沁vlog内容，换个关键词试试，比如“夜谈”或“城市漫步”。</div>
+      <p style="margin-top:1.6rem;color:var(--ink-2);font-size:.92rem">糖沁vlog 的每一期都会在片尾留下一个可执行的小建议，比如“今晚把手机放在客厅充电”“明天走两条没走过的街”。这些小建议累计起来，成了不少观众的生活清单。</p>
+    </div>
+  </section>
+
+  <section class="block" id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">成长记录</div>
+        <h2>糖沁vlog 的六年时间线</h2>
+        <p>从第一条 shaky 的开箱视频，到如今稳定的栏目结构，糖沁vlog 的变化都记在这里，也记在每一期视频的时长与语气里。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2021-04">2021 · 第一季起步</time>
+          <h3>只有一台旧相机</h3>
+          <p>糖沁vlog 从记录周末做饭开始，画面不稳定、光线也一般。她给第一条视频取名叫《先别想那么多》，后来这句话成了栏目的口头禅。</p>
+        </li>
+        <li>
+          <time datetime="2022-09">2022 · 找到节奏</time>
+          <h3>固定成“一餐一事”系列</h3>
+          <p>糖沁vlog 把内容收拢到厨房与街道两条线，开始尝试在现场收音。观众第一次发现，安静地看别人做饭，也能让人放松下来。</p>
+        </li>
+        <li>
+          <time datetime="2023-11">2023 · 加入长谈</time>
+          <h3>夜谈系列上线</h3>
+          <p>糖沁vlog 开始邀请朋友做两小时以上的长谈，聊工作瓶颈、亲密关系与离开家乡的决定。这些内容没有剧本，语气真实，被很多观众存进播放列表。</p>
+        </li>
+        <li>
+          <time datetime="2024-06">2024 · 走向现场</time>
+          <h3>城市漫步系列成形</h3>
+          <p>糖沁vlog 把镜头带到街巷和早市，坚持不写台词、不设计走位，让环境自己讲故事。系列上线后，评论区多了一批分享本地散步路线的朋友。</p>
+        </li>
+        <li>
+          <time datetime="2025-12">2025 · 沉淀与整理</time>
+          <h3>发布第一本手账合集</h3>
+          <p>糖沁vlog 把三年的手账页面整理成电子合集，附带使用说明。她说糖沁vlog 的意义不只是被看见，更是提醒自己日子有没有被认真过。</p>
+        </li>
+        <li>
+          <time datetime="2026-10">2026 · 持续更新</time>
+          <h3>第六季与季度计划</h3>
+          <p>糖沁vlog 现在保持每周两更，每月公布一次拍摄计划。第六季把“自我提升”独立成系列，关注记账、整理与表达能力这些具体的小目标。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">观众声音</div>
+        <h2>他们如何与糖沁vlog相处</h2>
+        <p>糖沁vlog 的观众来自不同的城市和职业，但常常提到同样的感受：看完以后更愿意动手去生活。下面三条来自真实反馈的改写。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="body">
+            <div class="meta"><span class="badge">观众</span><span>设计师 · 杭州</span></div>
+            <h3>“我把糖沁vlog当背景音”</h3>
+            <p>加班回家会放着糖沁vlog的做饭系列，声音很稳，没有大声的音乐。听着切菜声和油锅声，会觉得这一天终于安静下来了。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="54">👍 点赞 54</button>
+              <button class="chip copy">复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <div class="meta"><span class="badge">观众</span><span>研究生 · 成都</span></div>
+            <h3>“城市漫步让我敢一个人出门”</h3>
+            <p>跟着糖沁vlog走街串巷以后，我开始在周末自己找一条路线，拍几张照片，回家写一小段。原来一个人也可以过得挺热闹。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="77">👍 点赞 77</button>
+              <button class="chip copy">复制链接</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="body">
+            <div class="meta"><span class="badge">观众</span><span>产品经理 · 深圳</span></div>
+            <h3>“手账那期我看了三遍”</h3>
+            <p>糖沁vlog没有讲什么大道理，就是把页面一页页翻给我看。看完我把搁置了半年的本子重新拿出来，写完了第一页。</p>
+            <div class="card-actions">
+              <button class="chip like" data-count="63">👍 点赞 63</button>
+              <button class="chip copy">复制链接</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">常见问题</div>
+        <h2>关于糖沁vlog的解答</h2>
+        <p>这里整理了观众问得最多的几个问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">糖沁vlog多久更新一次？<span class="ic">+</span></button>
+          <div class="faq-a"><p>常规情况下糖沁vlog每周更新两期，周中一期短片记录当天的小事，周末一期长片呈现完整的过程。遇到需要长期跟拍的选题，会提前在页面上说明更新时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">糖沁vlog的拍摄设备复杂吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不复杂。糖沁vlog主要使用一台机身加一支定焦镜头，收音依靠领夹麦或机顶麦。坚持简单装备的原因是，设备越轻，糖沁vlog越容易在现场保持自然的说话状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以给糖沁vlog投稿选题吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>欢迎。你可以把想看的主题、所在城市的散步路线或一个想聊的话题写下来发送给栏目组。糖沁vlog会定期挑选可执行的建议，在月度计划里公开说明是否采纳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">糖沁vlog的内容可以转载吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>欢迎以分享链接的方式传播，糖沁vlog希望被更多人看到。若需要二次剪辑或商业使用，请先通过页脚的联系方式沟通，未经许可请勿直接搬运成片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么有的糖沁vlog没有字幕？<span class="ic">+</span></button>
+          <div class="faq-a"><p>城市漫步与夜谈系列会保留较多环境声与停顿，糖沁vlog只为关键段落配字幕，尽量不打断现场节奏。如果你需要完整字幕版本，可以在订阅后申请。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <div class="tag" style="color:#f3d9b0;font-weight:700;font-size:.85rem;letter-spacing:.15em">订阅更新</div>
+          <h2>别错过下一期糖沁vlog</h2>
+          <p>留下邮箱，糖沁vlog会在每期更新时发出一封简短邮件，只包含标题、时长与一句当天的天气，不会有别的内容。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="your@email.com" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="sub-note">我们尊重你的收件箱，可随时回复退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>糖沁vlog</h3>
+        <p style="font-size:.9rem;margin:0">一档记录普通人日子怎么过的中文影像栏目。用糖沁vlog的方式，把清晨、午后与深夜都留一点下来。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">关于糖沁vlog</a></li>
+          <li><a href="#series">内容系列</a></li>
+          <li><a href="#timeline">成长记录</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>邮箱：hello@tangqinvlog.cn</li>
+          <li>选题投稿：topic@tangqinvlog.cn</li>
+          <li>商务咨询：bd@tangqinvlog.cn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 糖沁vlog 生活影像栏目</span>
+      <span>城市漫步 · 一餐一事 · 成长记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBar = document.getElementById('filterBar');
+  var grid = document.getElementById('cardGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filterBar.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    var f = btn.getAttribute('data-filter');
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+
+  /* 搜索过滤 */
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', function(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.chip.like');
+    if(like){
+      var base = like.getAttribute('data-base');
+      if(!base){ base = like.getAttribute('data-count'); like.setAttribute('data-base', base); }
+      var n = parseInt(like.getAttribute('data-count'), 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        like.textContent = '👍 点赞 ' + (n - 1);
+        like.setAttribute('data-count', n - 1);
+      } else {
+        like.classList.add('liked');
+        like.textContent = '👍 已赞 ' + (n + 1);
+        like.setAttribute('data-count', n + 1);
+      }
+      return;
+    }
+    var save = e.target.closest('.chip.save');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '已收藏 ★' : '收藏';
+      showToast(on ? '已加入糖沁vlog收藏清单' : '已取消收藏');
+      return;
+    }
+    var copy = e.target.closest('.chip.copy');
+    if(copy){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('链接已复制，快分享给朋友');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接地址：' + location.href);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+    if(!wasOpen) item.classList.add('open');
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，下一期糖沁vlog见');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
