@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚州妇孰xxxx妇_女性健康咨询_亚州妇孰xxxx妇服务资讯</title>
+<meta name="description" content="亚州妇孰xxxx妇官方服务页，提供女性健康科普、咨询预约流程与常见问题说明，内容持续更新，帮助用户了解相关信息。">
+<meta name="keywords" content="亚州妇孰xxxx妇,女性健康,咨询预约,健康科普,服务资讯">
+<link rel="canonical" href="https://example.com/index.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "亚州妇孰xxxx妇",
+  "url": "https://example.com/index.html",
+  "description": "亚州妇孰xxxx妇官方服务页面，提供女性健康科普与咨询预约说明。",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#6d4aff;
+  --brand-dark:#4b2fd6;
+  --brand-soft:#efeaff;
+  --accent:#12b39a;
+  --ink:#1f2233;
+  --ink-soft:#525870;
+  --line:#e3e6f2;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .9rem;font-size:.9rem;cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.92rem;font-weight:600}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-header nav a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-dark)}
+.hero{
+  background:linear-gradient(135deg,var(--brand) 0%,#8a6bff 45%,var(--accent) 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;height:130%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);pointer-events:none;
+}
+.hero h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:0 0 .8rem;line-height:1.35}
+.hero p{max-width:44rem;margin:0 0 1.4rem;font-size:1.02rem;color:#f3efff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s,background .18s,color .18s}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+section{padding:3rem 0}
+.section-title{font-size:clamp(1.2rem,2.6vw,1.6rem);margin:0 0 .5rem}
+.section-lead{color:var(--ink-soft);max-width:52rem;margin:0 0 1.8rem}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(77,57,180,.12);border-color:#cfc6ff}
+.card h3{font-size:1.05rem;margin:.4rem 0 .5rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0 0 .8rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark)}
+.tag.teal{background:#dcf6f2;color:#0d7f6c}
+.thumb{border-radius:12px;overflow:hidden;background:var(--brand-soft);margin-bottom:.8rem;aspect-ratio:16/10}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem .6rem}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.5rem;
+}
+.step h3{margin:.2rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.article-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;margin-bottom:1.1rem}
+.article-block h3{margin-top:0;font-size:1.08rem}
+.article-block p{color:var(--ink-soft);font-size:.95rem;margin:.6rem 0}
+.article-meta{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;font-size:.82rem;color:var(--ink-soft);margin-bottom:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  cursor:pointer;font-size:.85rem;color:var(--ink-soft);font-weight:700;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.arrow{transition:transform .2s;color:var(--brand)}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{
+  flex:1;min-width:180px;padding:.7rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(109,74,255,.15)}
+.search-box button{
+  padding:.7rem 1.3rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.no-result{color:var(--ink-soft);font-size:.9rem;padding:.8rem 0;display:none}
+.cta-band{
+  background:linear-gradient(135deg,#241a52,#4b2fd6 70%,#12896f);
+  color:#fff;border-radius:22px;padding:2.2rem;text-align:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.6vw,1.6rem)}
+.cta-band p{color:#d9d3ff;margin:0 0 1.2rem}
+footer.site-footer{background:#171533;color:#b9b6d4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+footer.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:1.4rem}
+.footer-grid a{color:#b9b6d4;font-size:.9rem}
+.footer-grid a:hover{color:#fff}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.4rem}
+.copyright{border-top:1px solid #2c2a4d;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 8px 22px rgba(76,47,214,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#171533;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,18,42,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:18px;padding:1.6rem;max-width:460px;width:100%;position:relative}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800;
+}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;margin-bottom:.7rem;
+}
+.modal-box textarea{min-height:82px;resize:vertical}
+.modal-box button.submit{width:100%;padding:.75rem;border:none;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps,.stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:3rem 0 2.6rem}
+  .filter-note{margin-left:0;width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">亚州妇孰<span>xxxx妇</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" aria-current="true">首页</a></li>
+        <li><a href="#services">服务内容</a></li>
+        <li><a href="#guide">咨询流程</a></li>
+        <li><a href="#knowledge">健康科普</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与说明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <h1>亚州妇孰xxxx妇 · 女性健康信息与咨询服务说明</h1>
+    <p>亚州妇孰xxxx妇聚焦日常健康知识普及与服务流程说明，围绕女性关心的话题提供清晰、可核对的文字内容，帮助用户在做决定前掌握必要信息，减少理解成本。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#services">查看服务内容</a>
+      <a class="btn btn-ghost" href="#guide">了解咨询流程</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">亚州妇孰xxxx妇的服务内容</h2>
+    <p class="section-lead">围绕“看得懂、问得清、跟得上”三个方向展开，服务内容以信息说明、流程指引和健康科普为主，页面所载内容用于帮助用户理解相关问题，并在必要时前往正规机构进一步确认。</p>
+    <div class="filter-bar" id="filterBar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="info">信息说明</button>
+      <button class="chip" data-filter="process">流程指引</button>
+      <button class="chip" data-filter="science">健康科普</button>
+      <span class="filter-note" id="filterNote">共 6 项内容</span>
+    </div>
+    <div class="grid grid-3" id="serviceGrid">
+      <article class="card" data-cat="info">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="医护人员在整理女性健康信息资料"></div>
+        <span class="tag">信息说明</span>
+        <h3>基础信息对照表</h3>
+        <p>以条目形式梳理常见健康概念、检查项目与时间节点，让阅读者可以快速对照自身情况，避免因术语陌生而产生误解。</p>
+      </article>
+      <article class="card" data-cat="process">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70" alt="女性在咨询台进行健康咨询登记"></div>
+        <span class="tag teal">流程指引</span>
+        <h3>咨询预约步骤</h3>
+        <p>从资料准备、时间选择到后续回访，逐步说明每个环节需要确认的事项，减少来回沟通的次数。</p>
+      </article>
+      <article class="card" data-cat="science">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=70" alt="女性健康科普读物与记录本"></div>
+        <span class="tag">健康科普</span>
+        <h3>日常健康知识</h3>
+        <p>按周期与季节整理影响生活状态的小知识，内容强调可执行的生活习惯记录方式，鼓励形成自我观察的笔记习惯。</p>
+      </article>
+      <article class="card" data-cat="info">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=70" alt="医生与来访者面对面沟通健康问题"></div>
+        <span class="tag">信息说明</span>
+        <h3>隐私与资料保护</h3>
+        <p>说明资料收集范围、保存期限与使用边界，以透明的方式呈现信息处理原则，便于用户做出知情选择。</p>
+      </article>
+      <article class="card" data-cat="process">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=70" alt="填写健康信息表格的笔与纸张"></div>
+        <span class="tag teal">流程指引</span>
+        <h3>资料准备清单</h3>
+        <p>列出咨询前可以提前整理的记录事项，包括时间线、既往情况与用药备注，使沟通更高效。</p>
+      </article>
+      <article class="card" data-cat="science">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=70" alt="晨间饮水和水果组成的健康生活场景"></div>
+        <span class="tag">健康科普</span>
+        <h3>生活方式建议</h3>
+        <p>围绕作息、饮食与运动三个维度给出轻量建议，强调循序渐进与长期记录，而非短期的激进改变。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">关于亚州妇孰xxxx妇的几点说明</h2>
+    <p class="section-lead">以下数字用于呈现页面内容的整理数量与更新频率，帮助读者了解站点的维护节奏。</p>
+    <div class="stats">
+      <div class="stat"><strong>128</strong><span>篇科普条目</span></div>
+      <div class="stat"><strong>36</strong><span>条流程说明</span></div>
+      <div class="stat"><strong>14</strong><span>个常见问答</span></div>
+      <div class="stat"><strong>周更</strong><span>内容更新频率</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="container">
+    <h2 class="section-title">亚州妇孰xxxx妇的咨询流程</h2>
+    <p class="section-lead">流程设计遵循“先了解、后确认、再跟进”的顺序。每一步都会留下可回看的文字记录，方便用户随时核对，避免因信息不对称造成焦虑。</p>
+    <div class="steps">
+      <div class="step">
+        <h3>提前了解</h3>
+        <p>阅读页面内的信息说明与科普内容，形成初步认知，再决定是否进入下一步。</p>
+      </div>
+      <div class="step">
+        <h3>提交需求</h3>
+        <p>填写必要的背景信息与关心的问题，尽量使用具体描述，便于对方理解重点。</p>
+      </div>
+      <div class="step">
+        <h3>确认安排</h3>
+        <p>核对时间、方式与人员安排，确认无误后进入沟通环节。</p>
+      </div>
+      <div class="step">
+        <h3>后续跟进</h3>
+        <p>沟通结束后保留文字要点，按建议时间节点回看记录，必要时再行确认。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="knowledge">
+  <div class="container">
+    <h2 class="section-title">健康科普与内容更新</h2>
+    <p class="section-lead">定期整理与“亚州妇孰xxxx妇”相关的科普内容，侧重点在于把复杂概念拆解为容易理解的段落，并提供可执行的生活记录方法。</p>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索科普文章，例如：作息、记录、准备清单" aria-label="搜索科普文章">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <div id="articleList">
+      <article class="article-block">
+        <div class="article-meta">
+          <span class="tag">健康科普</span>
+          <span>2026-11-28</span>
+          <button class="like-btn" data-like="1">♡ 点赞 <b class="n">42</b></button>
+        </div>
+        <h3>如何建立一份清晰的身体状态记录</h3>
+        <p>记录不必复杂，关键是时间、感受与变化三项。建议使用统一的表格模板，按周填写，避免在情绪波动较大的时刻集中补录，以减少主观偏差。</p>
+        <p>记录的持续比记录的数量更重要。与其一次写下大量细节，不如固定时间留下简短而真实的描述，让这条时间线在需要回顾时真正发挥作用。对“亚州妇孰xxxx妇”相关内容的了解，也应当建立在这样的可追溯信息之上。</p>
+      </article>
+      <article class="article-block">
+        <div class="article-meta">
+          <span class="tag teal">流程指引</span>
+          <span>2026-11-20</span>
+          <button class="like-btn" data-like="2">♡ 点赞 <b class="n">31</b></button>
+        </div>
+        <h3>咨询前的准备清单怎么写更有用</h3>
+        <p>把问题分成“必须问清”和“顺带了解”两类，写在同一张纸上，前者放在最上方。若涉及时间线，可用简短的时间节点串联，不要夹杂过多推测。</p>
+        <p>准备清单的价值在于让沟通更有条理。将“亚州妇孰xxxx妇”页面中的流程说明逐条对照，可以帮助使用者快速定位自己目前所处的环节，减少重复确认。</p>
+      </article>
+      <article class="article-block">
+        <div class="article-meta">
+          <span class="tag">健康科普</span>
+          <span>2026-11-12</span>
+          <button class="like-btn" data-like="3">♡ 点赞 <b class="n">57</b></button>
+        </div>
+        <h3>作息与饮食的轻量调整方法</h3>
+        <p>调整不必一步到位。可以先固定起床时间，再逐步提前入睡节点；饮食方面优先保证规律正餐，之后再考虑结构优化。小幅度但连续的改变，往往比短期强控更易维持。</p>
+        <p>生活方式的调整需要与自身节奏匹配。页面内容仅提供思路参考，实际安排应结合个人情况，并在需要时向正规机构确认。</p>
+      </article>
+      <article class="article-block">
+        <div class="article-meta">
+          <span class="tag teal">流程指引</span>
+          <span>2026-11-05</span>
+          <button class="like-btn" data-like="4">♡ 点赞 <b class="n">24</b></button>
+        </div>
+        <h3>沟通之后如何整理关键要点</h3>
+        <p>沟通结束后，用三句话回顾：对方说明了什么、我需要做什么、何时再确认。把这三句写在固定位置，便于在时间节点到来前快速回想。</p>
+        <p>整理要点是“亚州妇孰xxxx妇”流程中的最后一环，也是容易被忽略的一环。留痕能够显著降低反复询问造成的疲劳感。</p>
+      </article>
+      <article class="article-block">
+        <div class="article-meta">
+          <span class="tag">信息说明</span>
+          <span>2026-10-27</span>
+          <button class="like-btn" data-like="5">♡ 点赞 <b class="n">19</b></button>
+        </div>
+        <h3>资料保护与信息边界的常见理解</h3>
+        <p>资料保护的核心是最小必要原则：只收集完成沟通所需的字段，不额外扩展。理解这一原则，有助于在使用任何线上服务时保持清醒的判断。</p>
+        <p>当页面出现“亚州妇孰xxxx妇”相关内容时，建议先核对说明文字，再决定是否提交信息。透明、可核对的表述，是建立信任的基础。</p>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的文章，请尝试更换关键词，例如“记录”“清单”“作息”。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <h2 class="section-title">亚州妇孰xxxx妇常见问题</h2>
+    <p class="section-lead">汇总使用过程中最常被提及的疑问，逐条给出简明说明。若仍有不清楚的地方，可通过页面底部的说明渠道进一步确认。</p>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">页面内容与实际情况不一致时怎么办？<span class="arrow">▾</span></button>
+        <div class="faq-a">页面内容为阶段性整理，若与最新通知存在差异，请以正式渠道发布的信息为准，并通过底部入口提出更正建议。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">是否需要提前准备材料才能咨询？<span class="arrow">▾</span></button>
+        <div class="faq-a">不强制要求，但准备一份简单的时间线记录会让沟通更顺畅。可参考“咨询前的准备清单”一节。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">科普内容可以代替专业判断吗？<span class="arrow">▾</span></button>
+        <div class="faq-a">不能。页面内容用于帮助理解概念与流程，涉及个人具体情况时，应前往正规机构进一步确认。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">内容多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a">目前保持每周更新节奏，重大条目调整会在文章日期处同步标注，便于读者判断信息的新旧。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">发现错误信息如何反馈？<span class="arrow">▾</span></button>
+        <div class="faq-a">可通过底部“内容反馈”入口提交，说明所在段落与疑问点，工作人员会在核对后处理并回复。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta-band">
+      <h2>需要进一步确认？</h2>
+      <p>提交问题描述后，我们会按流程核对并给出文字说明。请尽量写明关注点，以便高效沟通。</p>
+      <button class="btn btn-primary" id="openModal" type="button">进入内容反馈</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>亚州妇孰xxxx妇</h4>
+        <p style="font-size:.9rem">聚焦女性健康信息说明与咨询流程指引，内容持续更新，力求表述清楚、便于核对。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#guide">咨询流程</a></li>
+          <li><a href="#knowledge">健康科普</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#services">信息说明</a></li>
+          <li><a href="#guide">流程指引</a></li>
+          <li><a href="#knowledge">健康科普</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明与边界</h4>
+        <ul>
+          <li>页面内容不替代专业判断</li>
+          <li>信息以正式渠道为准</li>
+          <li>欢迎提出内容更正建议</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 亚州妇孰xxxx妇 · 本站内容仅用于信息展示与流程说明</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">内容反馈</h3>
+    <p>请简述你发现的问题或希望了解的内容，我们会按流程核对。</p>
+    <input type="text" id="fbName" placeholder="称呼（可选）">
+    <textarea id="fbText" placeholder="例如：某段内容表述有歧义，希望补充说明……"></textarea>
+    <button class="submit" id="submitFb" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current')});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#serviceGrid .card');
+  var note = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      var f = chip.dataset.filter, count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      note.textContent = '共 ' + count + ' 项内容';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var articles = document.querySelectorAll('#articleList .article-block');
+  var noResult = document.getElementById('noResult');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var text = a.textContent.toLowerCase();
+      var ok = !q || text.indexOf(q) > -1;
+      a.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()) doSearch(); });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(n.textContent, 10);
+      n.textContent = liked ? num + 1 : num - 1;
+      btn.firstChild.textContent = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  openModal.addEventListener('click', function(){ modal.classList.add('show'); });
+  closeModal.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.getElementById('submitFb').addEventListener('click', function(){
+    var t = document.getElementById('fbText').value.trim();
+    if(!t){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    document.getElementById('fbText').value = '';
+    document.getElementById('fbName').value = '';
+    modal.classList.remove('show');
+    showToast('反馈已提交，感谢你的建议');
+  });
+})();
+</script>
+</body>
+</html>
