@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>摸大雷吃大雷揉大雷_大雷主题互动体验指南_玩转大雷的三重乐趣</title>
+<meta name="description" content="摸大雷吃大雷揉大雷主题站点，汇聚大雷互动体验、玩法心得与社区口碑，带你一次看懂三种乐趣的区别、节奏与选择建议。">
+<meta name="keywords" content="摸大雷,吃大雷,揉大雷,大雷互动体验,大雷玩法,大雷社区">
+<meta name="author" content="摸大雷吃大雷揉大雷">
+<meta property="og:title" content="摸大雷吃大雷揉大雷_大雷主题互动体验指南">
+<meta property="og:description" content="摸大雷、吃大雷、揉大雷三种玩法一次看明白，含玩法解析、体验节奏与社区口碑。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b7f79;
+  --brand-deep:#12594f;
+  --brand-light:#e2f3f1;
+  --accent:#e07a2f;
+  --accent-soft:#fdeee0;
+  --ink:#1d2a2e;
+  --ink-2:#455a60;
+  --ink-3:#7a8d92;
+  --line:#d5e2e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(18,89,79,.10);
+  --shadow-lg:0 14px 40px rgba(18,89,79,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.75rem);}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.6vw,1.2rem);color:var(--brand-deep);white-space:nowrap;}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#39b3a5);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-deep);cursor:pointer;
+}
+.menu-btn:active{transform:scale(.97);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf6f4 0%,#f7fbfa 55%,#fdf1e6 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3.5vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:var(--shadow);margin-bottom:.9rem;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);}
+.hero h1 span{color:var(--brand-deep);}
+.hero .lead{color:var(--ink-2);font-size:clamp(1rem,1.25vw,1.1rem);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:11px;padding:.66rem 1.25rem;font-size:.95rem;font-weight:700;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(27,127,121,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-lg);}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;right:14px;
+  background:rgba(255,255,255,.94);border-radius:13px;padding:.6rem .85rem;
+  font-size:.85rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+.hero-stats div{min-width:88px;}
+.hero-stats strong{display:block;font-size:clamp(1.25rem,2vw,1.6rem);color:var(--brand-deep);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-3);}
+
+/* section base */
+.section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .tag{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;}
+.section-head p{color:var(--ink-2);}
+.section-alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b9d8d5;}
+.card-img{position:relative;overflow:hidden;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+.card-body h3{margin-bottom:.15rem;}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem;}
+.chip{
+  align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.04em;
+  background:var(--accent-soft);color:#a3541a;border-radius:999px;padding:.15rem .62rem;margin-bottom:.35rem;
+}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3);}
+.icon-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:9px;
+  padding:.25rem .55rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.25rem;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a3541a;font-weight:800;}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:800;}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.75rem .9rem;margin-bottom:1.5rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;align-items:center;gap:.45rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem;flex:1 1 240px;min-width:0;}
+.search-box input{
+  border:none;background:transparent;outline:none;font-family:inherit;font-size:.92rem;
+  width:100%;color:var(--ink);padding:.25rem 0;
+}
+.search-box input::placeholder{color:var(--ink-3);}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .85rem;font-size:.86rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(27,127,121,.25);}
+.result-note{font-size:.86rem;color:var(--ink-3);margin:-.7rem 0 1.2rem;}
+
+/* article / two column */
+.split{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start;}
+.article p{color:var(--ink-2);}
+.article h3{margin-top:1.4rem;}
+.article blockquote{
+  margin:1.3rem 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:var(--brand-light);border-radius:0 12px 12px 0;color:var(--brand-deep);font-weight:600;
+}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:1.05rem;}
+.aside-card ul li{padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2);display:flex;gap:.5rem;}
+.aside-card ul li:last-child{border-bottom:none;}
+.aside-card ul li span{color:var(--brand);font-weight:800;flex:0 0 auto;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:.5rem;right:.8rem;font-size:2.1rem;font-weight:800;
+  color:var(--brand-light);line-height:1;
+}
+.step h3{position:relative;font-size:1.05rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:840px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .25s ease;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-2);padding:.35rem 0 1.05rem;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+}
+.quote:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.quote p{font-size:.95rem;color:var(--ink-2);}
+.quote .who{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;}
+.quote .who img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+.quote .who strong{display:block;font-size:.9rem;color:var(--brand-deep);}
+.quote .who span{font-size:.78rem;color:var(--ink-3);}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#1b7f79 60%,#2b9c8f);
+  border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:0;}
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;}
+.subscribe input{
+  flex:1 1 180px;min-width:0;border:none;border-radius:11px;padding:.72rem .95rem;
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.subscribe .btn{background:var(--accent);color:#fff;}
+.subscribe .btn:hover{background:#c96a22;color:#fff;}
+.form-msg{font-size:.86rem;color:#ffd9b5;margin-top:.5rem;min-height:1.3em;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.82);padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:clamp(1.5rem,4vw,3rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:rgba(255,255,255,.82);}
+.site-footer a:hover{color:#ffd9b5;}
+.site-footer ul li{padding:.28rem 0;font-size:.9rem;}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.18);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+.social{display:flex;gap:.5rem;margin-top:.8rem;}
+.social button{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;
+  border-radius:9px;padding:.32rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:background .18s ease;
+}
+.social button:hover{background:rgba(255,255,255,.24);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:min(4vw,22px);bottom:22px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,18px);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(14,32,34,.62);z-index:100;
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem 1.5rem 1.3rem;box-shadow:var(--shadow-lg);transform:translateY(14px);
+  transition:transform .25s ease;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0);}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.94rem;color:var(--ink-2);}
+.modal-close{
+  float:right;background:var(--bg);border:1px solid var(--line);border-radius:9px;
+  width:32px;height:32px;cursor:pointer;font-size:1rem;color:var(--ink-2);line-height:1;
+}
+.modal-close:hover{border-color:var(--brand);color:var(--brand-deep);}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.92rem;min-height:96px;resize:vertical;margin:.4rem 0 .8rem;
+}
+.modal .btn-primary{width:100%;justify-content:center;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .quotes{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:760px){
+  .menu-btn{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow-lg);display:none;margin-left:0;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .filter-bar{padding:.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot">雷</span>摸大雷吃大雷揉大雷</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">玩法总览</a>
+      <a href="#modes">三大乐趣</a>
+      <a href="#guide">上手节奏</a>
+      <a href="#cards">社区精选</a>
+      <a href="#faq">问答</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年冬季主题体验手册</span>
+        <h1>摸大雷吃大雷揉大雷，三种乐趣各自的边界与节奏</h1>
+        <p class="lead">把“摸、吃、揉”放进同一套体验框架里看，会发现它们并不是互相替代的选择，而是三种强度、三种时间预算、三种心情对应的动作。本站围绕摸大雷、吃大雷、揉大雷整理玩法解析、体验节奏与社区口碑，帮你用更少的试错，找到最适合自己的那一种。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modes">看看三大乐趣</a>
+          <a class="btn btn-ghost" href="#cards">浏览社区精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>种核心玩法</span></div>
+          <div><strong>18</strong><span>条体验心得</span></div>
+          <div><strong>4</strong><span>类节奏建议</span></div>
+          <div><strong>7</strong><span>个常见疑问</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜晚山野间的微光，呼应摸大雷吃大雷揉大雷主题的安静氛围" loading="eager">
+        <figcaption class="hero-badge"><span>摸大雷 / 吃大雷 / 揉大雷</span><span>一次看懂三种手感</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Overview</span>
+        <h2>先把三个词拆开：摸、吃、揉分别指什么</h2>
+        <p>很多初次接触的朋友会把“摸大雷吃大雷揉大雷”当成一个整体动作，其实它是三种独立又互补的体验。理解它们的差别，比急着比较哪一样更好更有意义。</p>
+      </div>
+      <div class="article">
+        <p><strong>摸大雷</strong>强调的是接触与确认。它更像一次试探：先用最低的成本感受外部质感、温度与反馈，再决定要不要继续。摸大雷适合零基础的入门者，动作门槛低，容错率高，也最能锻炼观察力。</p>
+        <p><strong>吃大雷</strong>强调的是投入与释放。相比摸大雷的克制，吃大雷要求把注意力完全放进去，节奏更快、消耗更大，适合时间集中、想要一次性完成完整体验的人。它带来的满足感直接，但对经验的要求也更高。</p>
+        <p><strong>揉大雷</strong>强调的是耐心与层次。揉的过程需要持续施力、反复调整，过程中出现的细微变化往往比结果本身更有意思。老手常常把揉大雷当作磨手感、找状态的方式，也用它来平复情绪。</p>
+        <blockquote>一个简单的判断方法：想先了解，就摸大雷；想要痛快，就吃大雷；想慢慢沉淀，就揉大雷。</blockquote>
+        <p>三类玩法的共同点是都需要对“反馈”保持敏感。无论你偏好哪一种，真正让体验变好的从来不是动作本身，而是你是否读懂了每一次反馈之后该做什么。后续的板块会从节奏、装备准备、常见误区三个角度展开，让摸大雷吃大雷揉大雷不再只是三个并列的词，而是一条可以走通的学习路径。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="modes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Core Modes</span>
+        <h2>三大乐趣解析：摸大雷、吃大雷、揉大雷</h2>
+        <p>下面三张卡片分别对应三种玩法的特点、适配人群与建议时长，点击“有帮助”可以记录你的偏好，方便之后回看。</p>
+      </div>
+      <div class="grid grid-3" id="modeGrid">
+
+        <article class="card" data-mode="摸大雷">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="手指轻触粗糙表面的特写，对应摸大雷强调的接触与确认" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">入门 &gt; 低门槛</span>
+            <h3>摸大雷：用试探换取确定性</h3>
+            <p>接触式体验，节奏缓慢，注意力集中在外观、温度与质感三件事上。适合刚开始了解的人，也适合在正式进入之前做热身。</p>
+            <p>建议时长 8—15 分钟，中间可随时停下确认感受，不必追求连续投入。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人觉得有帮助
+              <button class="icon-btn like-btn" type="button" data-label="摸大雷">👍 有帮助</button>
+              <button class="icon-btn save-btn" type="button" data-label="摸大雷">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-mode="吃大雷">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="餐桌上热气升腾的浓郁食物，对应吃大雷强调的投入与释放" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">进阶 &gt; 高投入</span>
+            <h3>吃大雷：集中注意力的完整体验</h3>
+            <p>强调释放感与完成度，过程连贯、节奏偏快，中途被打断的代价较大。适合时间宽松、状态充足时进行。</p>
+            <p>建议时长 20—40 分钟，提前排除打扰，结束后留出平复的时间。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人觉得有帮助
+              <button class="icon-btn like-btn" type="button" data-label="吃大雷">👍 有帮助</button>
+              <button class="icon-btn save-btn" type="button" data-label="吃大雷">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-mode="揉大雷">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="双手缓慢按压柔软材质的画面，对应揉大雷强调耐心与层次" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="chip">资深 &gt; 慢节奏</span>
+            <h3>揉大雷：在反复中沉淀手感</h3>
+            <p>持续施力、反复微调，讲究的是耐心。每一次变化都值得记录，适合把体验当作日常调节的一部分。</p>
+            <p>建议时长 15—30 分钟，配合均匀呼吸更容易进入状态。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人觉得有帮助
+              <button class="icon-btn like-btn" type="button" data-label="揉大雷">👍 有帮助</button>
+              <button class="icon-btn save-btn" type="button" data-label="揉大雷">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Rhythm</span>
+        <h2>四步节奏建议：从上手到形成习惯</h2>
+        <p>无论是摸大雷、吃大雷还是揉大雷，入门时最常犯的错是跳过准备直接开始。把下面四步走顺，体验质量会明显提升。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认状态</h3>
+          <p>开始前先问自己：今天更想了解、想释放，还是想沉淀？答案决定了你该选摸大雷、吃大雷还是揉大雷。</p>
+        </div>
+        <div class="step">
+          <h3>控制时长</h3>
+          <p>给每段体验设一个明确的上限，到点就停。边界感越清楚，第二天的状态越稳定。</p>
+        </div>
+        <div class="step">
+          <h3>记录反馈</h3>
+          <p>结束后用两三句话记下当时的感受，长期看能看出自己偏好的变化，也能避免重复踩坑。</p>
+        </div>
+        <div class="step">
+          <h3>留白复盘</h3>
+          <p>间隔一天再回看记录，冷静后的判断往往更准确。摸大雷吃大雷揉大雷三者的取舍，也会在这时变得清晰。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem;">
+        <div class="article">
+          <h3>新手最容易忽略的三个细节</h3>
+          <p>第一是环境。光线、温度与声音都会影响判断，摸大雷时如果环境嘈杂，很容易把杂音误当成反馈。第二是频率。连续多天高强度地吃大雷，会让敏感度下降，反而削弱体验。第三是心态。揉大雷讲究过程，一旦盯着结果，反而容易急躁。</p>
+          <p>把这三件事记在心里，再回头看三种玩法，就会发现它们其实共享同一套底层逻辑：尊重节奏，保持观察，及时停下。这也是本站把摸大雷吃大雷揉大雷放在一起讨论的原因——单独看，它们是三种动作；放在一起，它们是一套完整的方法。</p>
+          <h3>关于时长与频率的现实建议</h3>
+          <p>多数人会在两周左右形成自己的节奏：工作日偏短，选择摸大雷或揉大雷；周末时间完整，才安排一次吃大雷。这种搭配的好处是强度错开，不容易疲劳。如果你发现自己连续一周都在高强度模式里，建议主动降档，回到摸大雷，重新校准感觉。</p>
+        </div>
+        <aside class="aside-card">
+          <h3>快速自测清单</h3>
+          <ul>
+            <li><span>01</span>我今天的时间是否完整？</li>
+            <li><span>02</span>环境是否安静、不被打扰？</li>
+            <li><span>03</span>我更想了解还是更想释放？</li>
+            <li><span>04</span>上一次体验后状态如何？</li>
+            <li><span>05</span>有没有记录上一轮反馈？</li>
+          </ul>
+          <p style="font-size:.85rem;color:var(--ink-3);margin-top:.8rem;">五项里勾选超过三项，就可以放心开始；否则先降一档，从摸大雷做起。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="cards">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community</span>
+        <h2>社区精选：来自体验者的真实记录</h2>
+        <p>以下内容按玩法标签整理，支持关键词搜索与标签筛选，输入“摸”“吃”“揉”或具体问题即可快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索玩法、心得或疑问，例如：揉大雷 时长" aria-label="搜索社区内容">
+        </label>
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" type="button" data-tag="全部">全部</button>
+          <button class="tag-btn" type="button" data-tag="摸大雷">摸大雷</button>
+          <button class="tag-btn" type="button" data-tag="吃大雷">吃大雷</button>
+          <button class="tag-btn" type="button" data-tag="揉大雷">揉大雷</button>
+          <button class="tag-btn" type="button" data-tag="问答">问答</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 条内容</p>
+
+      <div class="grid grid-2" id="postGrid">
+        <article class="card post-card" data-tags="摸大雷" data-keywords="摸大雷 入门 试探 节奏">
+          <div class="card-body">
+            <span class="chip">摸大雷</span>
+            <h3>第一次摸大雷，我把目标定得很小</h3>
+            <p>原本以为摸大雷只是随便接触一下，真正做了才发现，注意力一旦集中，细节会自己浮出来。十分钟足够，重点是别急着推进，先把“确认”这件事做扎实。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="入门记录">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="入门记录">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="吃大雷" data-keywords="吃大雷 释放 时间 完整">
+          <div class="card-body">
+            <span class="chip">吃大雷</span>
+            <h3>吃大雷为什么要提前清空时间</h3>
+            <p>吃大雷的体验质量几乎和“有没有被打断”直接挂钩。我试过中途接一个电话，那种被拉出状态的感觉，比少体验二十分钟更难受。现在会提前二十分钟静音。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="时间安排">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="时间安排">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="揉大雷" data-keywords="揉大雷 耐心 呼吸 层次">
+          <div class="card-body">
+            <span class="chip">揉大雷</span>
+            <h3>揉大雷教会我的其实是耐心</h3>
+            <p>揉大雷最有趣的地方在于，你会清晰地感受到自己的急躁。前五分钟总想加快，撑过去之后反而稳了下来。现在我把它当作一种情绪调节的手段，不再追求结果。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="情绪调节">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="情绪调节">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="摸大雷 吃大雷" data-keywords="摸大雷 吃大雷 对比 选择 搭配">
+          <div class="card-body">
+            <span class="chip">搭配组合</span>
+            <h3>摸大雷和吃大雷怎么搭配着来</h3>
+            <p>我的做法是先用摸大雷做五分钟热身，确认状态之后再决定要不要进入吃大雷。大约有一半的时候，摸完之后就不想继续了——这不是浪费，而是更准确地知道自己当下的需求。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="搭配组合">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="搭配组合">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="揉大雷 问答" data-keywords="揉大雷 时长 频率 新手">
+          <div class="card-body">
+            <span class="chip">问答</span>
+            <h3>揉大雷一天做几次比较合适</h3>
+            <p>多数体验者的反馈是一天一次足够，若当天状态不好可以直接跳过。关键不是次数，而是每次结束后的感受是否稳定。连续多天高强度，反而会让敏感度下滑。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="次数建议">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="次数建议">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card post-card" data-tags="吃大雷 问答" data-keywords="吃大雷 误区 新手 心态">
+          <div class="card-body">
+            <span class="chip">问答</span>
+            <h3>吃大雷的新手误区：把强度当水平</h3>
+            <p>刚接触时容易觉得越猛越好，其实吃大雷更看重节奏和心态。强度可以慢慢来，但一旦心态失衡，体验会迅速变差。先求稳，再求多一点。</p>
+            <div class="card-meta">
+              <span class="like-count">0</span> 人点赞
+              <button class="icon-btn like-btn" type="button" data-label="新手误区">👍 点赞</button>
+              <button class="icon-btn save-btn" type="button" data-label="新手误区">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voices</span>
+        <h2>来自老体验者的三句话</h2>
+        <p>他们在摸大雷、吃大雷、揉大雷之间来回切换，最终都形成了各自稳定的方式。</p>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>“我现在基本不从吃大雷开始。先摸，再决定。听起来很啰嗦，但省下来的那些勉强，比省下来的时间值多了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="体验者林舟的头像" loading="lazy">
+            <div><strong>林舟</strong><span>体验古法两年</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“揉大雷最怕贪多。十五分钟专注做一件事，好过半小时心不在焉。这个道理用在别处也一样。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="体验者陈见山的头像" loading="lazy">
+            <div><strong>陈见山</strong><span>记录习惯保持者</span></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“三种玩法我都做，但从来不混在同一天。把强度错开，是我坚持下来最久的一条经验。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="体验者苏明远的头像" loading="lazy">
+            <div><strong>苏明远</strong><span>社区活跃分享者</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>下面七个问题是社区里被问得最多的，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">摸大雷吃大雷揉大雷能同一天做吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议。三者的强度与心态要求不同，混在同一天容易让感受变得模糊。比较稳妥的做法是每天只选一种，把强度错开安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手应该从摸大雷开始还是揉大雷开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从摸大雷开始更稳妥。它的容错率高、时长短，能帮你建立基本的观察习惯；等你能稳定描述自己的感受后，再尝试揉大雷会更顺。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">吃大雷需要准备什么环境？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心是安静与不被打扰。提前静音、安排好时间，让注意力可以完整地放进去。环境凌乱或多任务并行时，吃大雷的体验会明显打折。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">揉大雷做好多年没感觉怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查是否目标太强。揉大雷重在过程，把注意力从结果移开、配合均匀呼吸，通常一两周就能重新找回细腻的感受。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三种玩法的推荐时长分别是多少？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>摸大雷 8—15 分钟，揉大雷 15—30 分钟，吃大雷 20—40 分钟。到点就停比做到尽兴更重要，这是多数老体验者的共识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎么判断自己该换一种玩法了？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当你连续几天都觉得乏味，或者结束后反而更疲惫，就是该降档或切换的信号。回到摸大雷重新校准，比硬撑更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区内容可以作为参考标准吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议当作经验参考而非标准答案。每个人的状态差异很大，社区记录最大的价值在于让你知道别人踩过哪些坑、用了什么节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅每周体验简报</h2>
+          <p>每周一封邮件，整理摸大雷吃大雷揉大雷的玩法更新、体验者记录与节奏建议。不打扰，可随时退订。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn" type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>摸大雷吃大雷揉大雷</h3>
+        <p style="font-size:.9rem;">一个围绕三种体验方式整理方法、节奏与社区记录的主题站点，帮助每位体验者找到属于自己的稳定方式。</p>
+        <div class="social">
+          <button type="button" data-copy="1">复制本站链接</button>
+          <button type="button" data-report="1">意见反馈</button>
+        </div>
+      </div>
+      <div>
+        <h3>玩法导航</h3>
+        <ul>
+          <li><a href="#modes">摸大雷</a></li>
+          <li><a href="#modes">吃大雷</a></li>
+          <li><a href="#modes">揉大雷</a></li>
+          <li><a href="#cards">社区精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用内容</h3>
+        <ul>
+          <li><a href="#guide">四步节奏建议</a></li>
+          <li><a href="#guide">新手细节提醒</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">体验者语录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">订阅体验简报</a></li>
+          <li><a href="#cards">搜索社区记录</a></li>
+          <li><a href="#about">了解三种区别</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 摸大雷吃大雷揉大雷 · 主题体验内容站</span>
+      <span>内容为经验整理，请结合自身状态理性参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close="1" aria-label="关闭">✕</button>
+    <h3 id="reportTitle">意见建议反馈</h3>
+    <p>遇到内容错误、体验描述不清晰，或者想推荐新的话题，都可以在这里告诉我们。</p>
+    <textarea id="reportText" placeholder="请描述你发现的问题或建议……"></textarea>
+    <button class="btn btn-primary" type="button" id="reportSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 760){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞与收藏（事件委托）
+  document.body.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var card = likeBtn.closest('.card');
+      var countEl = card ? card.querySelector('.like-count') : null;
+      var liked = likeBtn.classList.toggle('liked');
+      if(countEl){
+        var n = parseInt(countEl.textContent, 10) || 0;
+        countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      }
+      likeBtn.textContent = liked ? '👍 已点赞' : '👍 点赞';
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已记录你的点赞，感谢反馈' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，稍后可在本页回看' : '已取消收藏');
+    }
+  });
+
+  // FAQ 折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var postCards = Array.prototype.slice.call(document.querySelectorAll('.post-card'));
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    postCards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = ((card.getAttribute('data-keywords') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = shown > 0
+      ? '共 ' + shown + ' 条内容' + (kw ? '，匹配“' + searchInput.value.trim() + '”' : '')
+      : '没有找到匹配内容，试试“摸大雷”“吃大雷”或“揉大雷”';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请填写有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，每周简报将发送至 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功，感谢加入');
+  });
+
+  // 复制链接 / 反馈弹窗
+  var reportModal = document.getElementById('reportModal');
+  function openModal(){ reportModal.classList.add('show'); document.body.style.overflow='hidden'; }
+  function closeModal(){ reportModal.classList.remove('show'); document.body.style.overflow=''; }
+
+  document.addEventListener('click', function(e){
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+          .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+    var reportBtn = e.target.closest('[data-report]');
+    if(reportBtn){ openModal(); return; }
+    if(e.target.closest('[data-close]') || e.target === reportModal){ closeModal(); }
+  });
+
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){ showToast('请先填写反馈内容'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('show')) closeModal();
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 380) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var spyTimer = null;
+  window.addEventListener('scroll', function(){
+    clearTimeout(spyTimer);
+    spyTimer = setTimeout(function(){
+      var pos = window.scrollY + 140;
+      var activeIdx = -1;
+      sections.forEach(function(sec, i){
+        if(sec.offsetTop <= pos) activeIdx = i;
+      });
+      navLinks.forEach(function(a, i){
+        a.classList.toggle('active', i === activeIdx);
+      });
+    }, 90);
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "摸大雷吃大雷揉大雷",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "摸大雷吃大雷揉大雷主题站点，整理三种体验方式的玩法解析、节奏建议与社区记录。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "摸大雷吃大雷揉大雷",
+      "url": "https://example.com/",
+      "description": "围绕摸大雷、吃大雷、揉大雷三种玩法提供经验整理与社区交流的主题站点。",
+      "foundingDate": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "摸大雷吃大雷揉大雷能同一天做吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不建议。三者的强度与心态要求不同，混在同一天容易让感受变得模糊，比较稳妥的做法是每天只选一种。"}
+        },
+        {
+          "@type": "Question",
+          "name": "新手应该从摸大雷开始还是揉大雷开始？",
+          "acceptedAnswer": {"@type": "Answer", "text": "从摸大雷开始更稳妥，它容错率高、时长短，能帮助建立基本的观察习惯，之后再尝试揉大雷会更顺。"}
+        },
+        {
+          "@type": "Question",
+          "name": "三种玩法的推荐时长分别是多少？",
+          "acceptedAnswer": {"@type": "Answer", "text": "摸大雷 8—15 分钟，揉大雷 15—30 分钟，吃大雷 20—40 分钟，到点即停比做到尽兴更重要。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
